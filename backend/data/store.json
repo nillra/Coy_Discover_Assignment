@@ -1,0 +1,544 @@
+{
+  "profiles": [
+    {
+      "id": 1,
+      "name": "Aarav",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "bio": "Coffee, conversations and weekend treks.",
+      "city": "Bengaluru",
+      "interests": [
+        "Travel",
+        "Music",
+        "Hiking"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Ananya",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "bio": "Finding new cafés and collecting little moments.",
+      "city": "Hyderabad",
+      "interests": [
+        "Food",
+        "Photography",
+        "Books"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Rohan",
+      "age": 25,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Software developer by day, badminton player by evening.",
+      "city": "Pune",
+      "interests": [
+        "Technology",
+        "Badminton",
+        "Movies"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Meera",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85",
+      "bio": "Always up for a spontaneous road trip.",
+      "city": "Chennai",
+      "interests": [
+        "Travel",
+        "Art",
+        "Music"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Ishaan",
+      "age": 26,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Fitness, good food and better playlists.",
+      "city": "Mumbai",
+      "interests": [
+        "Fitness",
+        "Food",
+        "Music"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Diya",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "bio": "Bookstores, sunsets and long walks.",
+      "city": "Bengaluru",
+      "interests": [
+        "Books",
+        "Nature",
+        "Coffee"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Kabir",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "bio": "Learning guitar. Open to music recommendations.",
+      "city": "Delhi",
+      "interests": [
+        "Music",
+        "Gaming",
+        "Travel"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Sana",
+      "age": 25,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "bio": "A curious mind with a love for design.",
+      "city": "Kochi",
+      "interests": [
+        "Design",
+        "Art",
+        "Reading"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Aditya",
+      "age": 27,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Weekend cyclist and amateur chef.",
+      "city": "Hyderabad",
+      "interests": [
+        "Cycling",
+        "Cooking",
+        "Fitness"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Nisha",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85",
+      "bio": "Here for meaningful conversations.",
+      "city": "Jaipur",
+      "interests": [
+        "Movies",
+        "Food",
+        "Dance"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "Vihaan",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Mountains over beaches, most days.",
+      "city": "Dehradun",
+      "interests": [
+        "Hiking",
+        "Photography",
+        "Travel"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Tara",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "bio": "Dancing through life, one playlist at a time.",
+      "city": "Mumbai",
+      "interests": [
+        "Dance",
+        "Music",
+        "Fashion"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Arjun",
+      "age": 26,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "bio": "Cricket, coding and chai.",
+      "city": "Chennai",
+      "interests": [
+        "Cricket",
+        "Technology",
+        "Food"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Ira",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "bio": "I paint when words aren't enough.",
+      "city": "Pune",
+      "interests": [
+        "Art",
+        "Museums",
+        "Coffee"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Dev",
+      "age": 25,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Trying every street-food spot in town.",
+      "city": "Delhi",
+      "interests": [
+        "Food",
+        "Travel",
+        "Movies"
+      ]
+    },
+    {
+      "id": 16,
+      "name": "Riya",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85",
+      "bio": "Nature lover and plant parent.",
+      "city": "Bengaluru",
+      "interests": [
+        "Nature",
+        "Gardening",
+        "Books"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "Neil",
+      "age": 27,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "bio": "A little introverted, very curious.",
+      "city": "Kochi",
+      "interests": [
+        "Reading",
+        "Technology",
+        "Hiking"
+      ]
+    },
+    {
+      "id": 18,
+      "name": "Aisha",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "bio": "Ocean air and live music, please.",
+      "city": "Goa",
+      "interests": [
+        "Music",
+        "Beach",
+        "Photography"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "Karan",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "bio": "Badminton enthusiast and movie buff.",
+      "city": "Jaipur",
+      "interests": [
+        "Badminton",
+        "Movies",
+        "Fitness"
+      ]
+    },
+    {
+      "id": 20,
+      "name": "Pooja",
+      "age": 26,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "bio": "Making ordinary days memorable.",
+      "city": "Hyderabad",
+      "interests": [
+        "Cooking",
+        "Travel",
+        "Art"
+      ]
+    },
+    {
+      "id": 21,
+      "name": "Manav",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "bio": "I like building things and exploring places.",
+      "city": "Mumbai",
+      "interests": [
+        "Technology",
+        "Travel",
+        "Cycling"
+      ]
+    },
+    {
+      "id": 22,
+      "name": "Zoya",
+      "age": 25,
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85",
+      "bio": "Dessert first. Questions later.",
+      "city": "Bengaluru",
+      "interests": [
+        "Baking",
+        "Food",
+        "Fashion"
+      ]
+    },
+    {
+      "id": 23,
+      "name": "Siddharth",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Football, friends and fresh air.",
+      "city": "Pune",
+      "interests": [
+        "Football",
+        "Fitness",
+        "Gaming"
+      ]
+    },
+    {
+      "id": 24,
+      "name": "Kavya",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "bio": "A storyteller who loves discovering new places.",
+      "city": "Chennai",
+      "interests": [
+        "Writing",
+        "Travel",
+        "Books"
+      ]
+    },
+    {
+      "id": 25,
+      "name": "Reyansh",
+      "age": 26,
+      "photo": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=85",
+      "bio": "Learning something new every day.",
+      "city": "Delhi",
+      "interests": [
+        "Technology",
+        "Photography",
+        "Music"
+      ]
+    },
+    {
+      "id": 26,
+      "name": "Mira",
+      "age": 23,
+      "photo": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",
+      "bio": "Concerts are my happy place.",
+      "city": "Kochi",
+      "interests": [
+        "Music",
+        "Dance",
+        "Travel"
+      ]
+    },
+    {
+      "id": 27,
+      "name": "Atharv",
+      "age": 25,
+      "photo": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Early morning runs and late-night films.",
+      "city": "Mumbai",
+      "interests": [
+        "Running",
+        "Movies",
+        "Coffee"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "Lavanya",
+      "age": 22,
+      "photo": "https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=900&q=85",
+      "bio": "Creative soul, practical mind.",
+      "city": "Hyderabad",
+      "interests": [
+        "Design",
+        "Art",
+        "Reading"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "Pranav",
+      "age": 27,
+      "photo": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=85",
+      "bio": "Let's talk about food and football.",
+      "city": "Bengaluru",
+      "interests": [
+        "Football",
+        "Food",
+        "Travel"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "Sia",
+      "age": 24,
+      "photo": "https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85",
+      "bio": "Chasing sunsets and good stories.",
+      "city": "Goa",
+      "interests": [
+        "Beach",
+        "Photography",
+        "Books"
+      ]
+    }
+  ],
+  "incomingLikes": [
+    1,
+    4,
+    6,
+    9,
+    12,
+    15,
+    18,
+    22,
+    27,
+    30
+  ],
+  "swipes": [
+    {
+      "userId": 1,
+      "profileId": 1,
+      "action": "like",
+      "createdAt": "2026-12-01T17:08:20.208Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 2,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:10.418Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 3,
+      "action": "like",
+      "createdAt": "2026-12-01T17:12:15.875Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 4,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:19.143Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 5,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:21.585Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 6,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:43.081Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 7,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:45.592Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 8,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:12:48.141Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 9,
+      "action": "like",
+      "createdAt": "2026-12-01T17:12:51.298Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 10,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:13:01.203Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 11,
+      "action": "pass",
+      "createdAt": "2026-12-01T17:13:04.724Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 12,
+      "action": "like",
+      "createdAt": "2026-12-01T17:13:06.692Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 13,
+      "action": "like",
+      "createdAt": "2026-12-01T17:13:12.978Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 14,
+      "action": "like",
+      "createdAt": "2026-12-01T17:13:15.046Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 15,
+      "action": "pass",
+      "createdAt": "2026-12-04T04:34:48.046Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 16,
+      "action": "pass",
+      "createdAt": "2026-12-04T04:34:52.320Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 17,
+      "action": "pass",
+      "createdAt": "2026-12-04T04:34:54.961Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 18,
+      "action": "like",
+      "createdAt": "2026-12-04T04:34:57.060Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 19,
+      "action": "pass",
+      "createdAt": "2026-12-04T04:35:06.525Z"
+    }
+  ],
+  "matches": [
+    {
+      "userId": 1,
+      "profileId": 1,
+      "createdAt": "2026-12-01T17:08:20.208Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 9,
+      "createdAt": "2026-12-01T17:12:51.298Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 12,
+      "createdAt": "2026-12-01T17:13:06.692Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 18,
+      "createdAt": "2026-12-04T04:34:57.060Z"
+    }
+  ]
+}
