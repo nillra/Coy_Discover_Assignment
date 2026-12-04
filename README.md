@@ -176,15 +176,14 @@ Add screenshots of your application after running it locally.
 
 ### Discover Page
 
-<!-- Add your Discover page screenshot here -->
+![alt text](image.png)
 
 ### Match Notification
 
-<!-- Add your Match notification screenshot here -->
+![alt text](image-2.png)
 
 ### Matches Page
-
-<!-- Add your Matches page screenshot here -->
+![alt text](image-1.png)
 
 ## 9. Demo Matching
 
