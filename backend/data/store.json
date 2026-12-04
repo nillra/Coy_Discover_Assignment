@@ -517,6 +517,72 @@
       "profileId": 19,
       "action": "pass",
       "createdAt": "2026-12-04T04:35:06.525Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 20,
+      "action": "like",
+      "createdAt": "2026-12-04T05:13:46.058Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 21,
+      "action": "like",
+      "createdAt": "2026-12-04T05:13:48.832Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 22,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:13:55.468Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 23,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:14:00.506Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 24,
+      "action": "like",
+      "createdAt": "2026-12-04T05:14:02.634Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 25,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:14:12.550Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 26,
+      "action": "like",
+      "createdAt": "2026-12-04T05:14:14.448Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 27,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:15:11.076Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 28,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:15:13.132Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 29,
+      "action": "pass",
+      "createdAt": "2026-12-04T05:15:15.071Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 30,
+      "action": "like",
+      "createdAt": "2026-12-04T05:15:16.621Z"
     }
   ],
   "matches": [
@@ -539,6 +605,11 @@
       "userId": 1,
       "profileId": 18,
       "createdAt": "2026-12-04T04:34:57.060Z"
+    },
+    {
+      "userId": 1,
+      "profileId": 30,
+      "createdAt": "2026-12-04T05:15:16.622Z"
     }
   ]
 }
